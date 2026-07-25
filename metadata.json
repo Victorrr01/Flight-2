@@ -1,0 +1,6 @@
+{
+  "name": "Flight Booking Assistance",
+  "description": "Independent landing page for flight booking, changes, and cancellations via phone support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
